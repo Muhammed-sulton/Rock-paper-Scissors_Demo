@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rock Paper Scissors — Demo</title>
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="stage">
+      <div class="card" id="mainCard">
+        <div class="top">
+          <div class="title">ROCK PAPER SCISSORS</div>
+          <div class="score">
+            <div>
+              <div style="font-size:11px;color:var(--muted);">Score</div>
+              <div class="num" id="score">0</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-area">
+          <div class="pick-grid" id="choices">
+            <div class="pick blue" data-pick="paper" title="Paper"><div class="inner">✋</div></div>
+            <div class="pick yellow" data-pick="scissors" title="Scissors"><div class="inner">✌️</div></div>
+            <div class="pick red" data-pick="rock" title="Rock"><div class="inner">✊</div></div>
+          </div>
+          <div class="rules" id="rulesBtn">Rules</div>
+        </div>
+
+        <div class="result-card" id="resultCard">
+          <div class="result-slot">
+            <div class="label">You Picked</div>
+            <div class="big blue" id="userPick">—</div>
+          </div>
+
+          <div class="result-center">
+            <div class="outcome" id="outcomeText">Make your pick</div>
+            <div><button class="btn" id="playAgain" style="display:none;">Play Again</button></div>
+          </div>
+
+          <div class="result-slot">
+            <div class="label">The House Picked</div>
+            <div class="big red" id="housePick">—</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Link to external JS -->
+  <script src="script.js"></script>
+</body>
+</html>
